@@ -1,5 +1,8 @@
 # 📻 onepick — State over History
 
+> [!WARNING]
+> **Archived / Deprecated (2026-12-05)** — Questo progetto non è più mantenuto ed è conservato in sola lettura come archivio storico (include un bundle `zen.min.js` legacy). Per i progetti audio/P2P attivi vedi [TuneCamp](https://github.com/scobru/tunecamp) e [Spore](https://github.com/scobru/spore).
+
 > **Uno stato, non un archivio.**  
 > Una radio: ogni nodo trasmette un'unica frequenza musicale attiva.  
 > Protocollo P2P decentralizzato su rete Zen.
